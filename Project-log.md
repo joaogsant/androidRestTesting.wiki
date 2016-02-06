@@ -5,3 +5,5 @@ Since I was eager to start invoking webservices, I tried doing it the foolish wa
 But instead of downloading the jar, I decided to [add it on gradle dependecies](https://github.com/joaogsant/androidRestTesting/wiki/How-TODOs#adding_graddle_dependency).
 
 After [configuring my android manifest](https://github.com/joaogsant/androidRestTesting/wiki/How-TODOs#configure_android_manifest) and performing some minor tweaks, it started working! THE WEB WAS NOW IN MY REACH! MUAHAHAH :satisfied:
+
+I started by testing with a [weather api](http://openweathermap.org/api), just to get a feeling on how to handle results and exceptions.
