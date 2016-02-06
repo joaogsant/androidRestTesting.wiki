@@ -19,6 +19,10 @@ Open the Module: app `build.gradle`:
 
 ![build_gradle](http://i.imgur.com/xmGOBgz.png)
 
+```python
+//TODO analyse maven-metadata.xml
+```
+
 Insert the dependency inside the `dependencies` section:
 Example:
 ```javascript
