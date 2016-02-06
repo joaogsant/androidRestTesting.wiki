@@ -9,7 +9,7 @@ So, you your awesome project in need of an awesome library.
 ```
 
 ## Refer to a remote repository
-Most libraries you'll used are probably on a public repository
+Most libraries you'll used are probably on a remote repository
 ```python
 //TODO
 ```
